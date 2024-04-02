@@ -1,24 +1,11 @@
 <template>
-  <div class="container">
-    <div class="component">
-      <chatroomList />
-    </div>
-  </div>
+	<div>
+		<RouterView />
+	</div>
 </template>
 
-<script>
-// import HelloWorld from './components/HelloWorld.vue'
-// import chatConversation from './components/chatConversation.vue'
-import chatroomList from './components/chatroomList.vue'
-export default {
-  name: 'App',
-  components: {
-    chatroomList,
-    // chatConversation
-  }
-}
+<script setup>
+import { RouterView } from 'vue-router';
 </script>
 
-<style scopped>
-
-</style>
+<style scoped></style>
