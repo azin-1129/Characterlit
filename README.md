@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./RMimg/logo.png">
+<img src="exec/RMimg/logo.png">
 </p>
 
 # 📕 목차 
@@ -89,7 +89,7 @@
 
 # 🧮 시스템 아키텍처
 
-<img src="./RMimg/시스템 아키텍처.jpg" alt="마이페이지" width="900px" height="700px">
+<img src="exec/RMimg/시스템 아키텍처.jpg" alt="마이페이지" width="900px" height="700px">
 
 <br />
 <br />
@@ -103,7 +103,7 @@
 <br />
 
 ## ❤ 메인페이지
-<img src="./RMimg/시작.gif" alt="start" width="800px" height="450px">
+<img src="exec/RMimg/시작.gif" alt="start" width="800px" height="450px">
 
 <br />
 
@@ -115,7 +115,7 @@
 <br />
 
 ## 🤝 회원가입 및 로그인페이지
-<img src="./RMimg/회원가입페이지.gif" alt="singnup" width="800px" height="450px">
+<img src="exec/RMimg/회원가입페이지.gif" alt="singnup" width="800px" height="450px">
 
 <br />
 
@@ -129,7 +129,7 @@
 <br />
 
 ## 🌏 경매상품페이지
-<img src="./RMimg/메인페이지.gif" alt="singnup" width="800px" height="450px">
+<img src="exec/RMimg/메인페이지.gif" alt="singnup" width="800px" height="450px">
 
 <br />
 
@@ -143,9 +143,9 @@
 <br />
 
 ## ✍ 상품 등록
-<img src="./RMimg/상품등록1.gif" alt="input" width="800px" height="450px">
+<img src="exec/RMimg/상품등록1.gif" alt="input" width="800px" height="450px">
 <br />
-<img src="./RMimg/상품등록2.gif" alt="input" width="800px" height="450px">
+<img src="exec/RMimg/상품등록2.gif" alt="input" width="800px" height="450px">
 <br />
 
 
@@ -158,7 +158,7 @@
 <br />
 
 ## ✍ 상품 수정
-<img src="./RMimg/상품수정.gif" alt="input" width="800px" height="450px">
+<img src="exec/RMimg/상품수정.gif" alt="input" width="800px" height="450px">
 <br />
 
 <br />
@@ -173,9 +173,9 @@
 <br />
 
 ## 🎁 상품 상세정보(경매)
-<img src="./RMimg/상품상세정보1.gif" alt="input" width="800px" height="450px">
+<img src="exec/RMimg/상품상세정보1.gif" alt="input" width="800px" height="450px">
 <br />
-<img src="./RMimg/상품상세정보2.gif" alt="input" width="800px" height="450px">
+<img src="exec/RMimg/상품상세정보2.gif" alt="input" width="800px" height="450px">
 
 <br />
 
@@ -191,7 +191,7 @@
 <br />
 
 ## 🗣 채팅
-<img src="./RMimg/채팅.gif" alt="cal" width="800px" height="450px">
+<img src="exec/RMimg/채팅.gif" alt="cal" width="800px" height="450px">
 
 <br />
 
@@ -203,7 +203,7 @@
 <br />
 
 ## 🤭 마이페이지
-<img src="./RMimg/마이페이지.gif" alt="cal" width="800px" height="450px">
+<img src="exec/RMimg/마이페이지.gif" alt="cal" width="800px" height="450px">
 
 <br />
 
@@ -217,7 +217,7 @@
 <br />
 
 ## 💎 페이(캐릿페이)
-<img src="./RMimg/캐릿페이.gif" alt="search" width="800px" height="450px">
+<img src="exec/RMimg/캐릿페이.gif" alt="search" width="800px" height="450px">
 <br />
 
 - 계좌이체와 카카오페이를 통해 포인트를 충전할 수 있습니다
@@ -274,14 +274,14 @@
 # 📃 설계 문서
 
 ## ERD
-<img src="./RMimg/ERD.png" alt="erd" width="800px" height="450px">
+<img src="exec/RMimg/ERD.png" alt="erd" width="800px" height="450px">
 
 <br />
 <br />
 <br />
 
 ## 시퀀스다이어그램 (경매입찰관련)
-<img src="./RMimg/입찰관련로직.png" alt="시퀀스" width="800px" height="800px">
+<img src="exec/RMimg/입찰관련로직.png" alt="시퀀스" width="800px" height="800px">
 
 <br />
 <br />
@@ -289,7 +289,7 @@
 
 ## 플로우차트 (경매입찰관련)
 
-<img src="./RMimg/입찰플로우차트.png" alt="플로우" width="800px" height="800px">
+<img src="exec/RMimg/입찰플로우차트.png" alt="플로우" width="800px" height="800px">
 
 <br />
 <br />
